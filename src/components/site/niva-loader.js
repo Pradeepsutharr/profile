@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 
-const SCRIPT_SRC = "https://app.getniva.ai/pradeep-suthar/widget.js";
+const SCRIPT_SRC = "https://app.vatoo.ai/pradeep-suthar/widget.js";
 const BOT_KEY = "pk_live_05bdd5b34731a5e7d88611bc5c456b8d";
 
 /**
