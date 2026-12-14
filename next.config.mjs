@@ -9,6 +9,9 @@ const securityHeaders = [
 ];
 
 const nextConfig = {
+  experimental: {
+    agentUpgrade: "security",
+  },
   // Keep title/description in <head> for all UAs (incl. Lighthouse), not streamed late into body.
   htmlLimitedBots: /.*/,
   images: {
